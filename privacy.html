@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luvel — Privacy Policy / Informativa sulla Privacy</title>
+  <meta name="description" content="Official Privacy Policy for the Luvel Android application (io.github.jookun.luvel), including Android Usage Access and Google Health Connect Limited Use disclosures." />
+  <style>
+    :root {
+      --bg: #0f1412;
+      --surface-low: #161d19;
+      --surface: #1b231e;
+      --surface-high: #242e28;
+      --on-surface: #e2e7e3;
+      --on-surface-variant: #b3bfb7;
+      --primary: #8fc7a2;
+      --primary-container: #214f35;
+      --on-primary-container: #c3f0d1;
+      --tertiary: #e0c07a;
+      --outline-variant: #36413a;
+    }
+
+    html[data-theme="light"] {
+      --bg: #f6f8f5;
+      --surface-low: #eef2ec;
+      --surface: #e6ece4;
+      --surface-high: #dce5da;
+      --on-surface: #171d1a;
+      --on-surface-variant: #424e47;
+      --primary: #2d6a4f;
+      --primary-container: #c3f0d1;
+      --on-primary-container: #0c3321;
+      --tertiary: #7f5d15;
+      --outline-variant: #c7d2ca;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--on-surface);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      border: 1px solid var(--outline-variant);
+    }
+    .controls {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+    .pill-btn {
+      border: 1px solid var(--outline-variant);
+      background: var(--surface);
+      color: var(--on-surface);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill-btn.active {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: transparent;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.75rem 1.25rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface-low);
+      border-radius: 22px;
+      padding: 1.4rem 1.5rem;
+      border: 1px solid var(--outline-variant);
+    }
+    .hero {
+      background: var(--surface-high);
+      border-radius: 26px;
+      padding: 1.75rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: clamp(1.7rem, 3vw, 2.25rem); line-height: 1.2; }
+    h2 { margin: 0 0 0.65rem; font-size: 1.2rem; color: var(--primary); }
+    p { margin: 0 0 0.85rem; color: var(--on-surface-variant); }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { margin: 0 0 0.85rem; padding-left: 1.3rem; color: var(--on-surface-variant); }
+    li { margin-bottom: 0.35rem; }
+    strong { color: var(--on-surface); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.86em;
+      background: var(--surface);
+      color: var(--primary);
+      padding: 0.12em 0.4em;
+      border-radius: 6px;
+      border: 1px solid var(--outline-variant);
+    }
+    .callout {
+      border-left: 4px solid var(--tertiary);
+      background: var(--surface);
+      padding: 0.95rem 1.15rem;
+      border-radius: 14px;
+      margin-top: 0.65rem;
+    }
+    a { color: var(--primary); }
+    .lang-section[hidden] { display: none; }
+    footer {
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--on-surface-variant);
+      padding-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <img src="luvel-icon.svg" alt="Luvel icon" />
+        <span>Luvel · Privacy Policy</span>
+      </div>
+      <div class="controls">
+        <button class="pill-btn active" id="btnEn" type="button">English</button>
+        <button class="pill-btn" id="btnIt" type="button">Italiano</button>
+        <button class="pill-btn" id="btnTheme" type="button">Theme: Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================= ENGLISH ========================= -->
+    <div id="lang-en" class="lang-section">
+      <section class="hero">
+        <span class="badge">100% On-Device · Zero Tracking · No External Servers</span>
+        <h1>Privacy Policy — Luvel</h1>
+        <p>
+          <strong>Effective Date:</strong> December 24, 2026 ·
+          <strong>Application:</strong> Luvel (<code>io.github.jookun.luvel</code>) ·
+          <strong>Developer:</strong> JooKun
+        </p>
+        <p>
+          Luvel is a digital wellbeing and mindful habit-building Android app that grows virtual botanical plants based on your daily balance of screen time and physical activity. Your privacy is a core architectural principle: <strong>all processing and storage happen exclusively on your Android device.</strong>
+        </p>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>1. Data We Do NOT Collect</h2>
+        <ul>
+          <li>Luvel has <strong>no user accounts</strong>, no login, and no cloud backend.</li>
+          <li>Luvel sends <strong>zero personal, usage, or health data</strong> to any external server, analytics service, advertising network, or third party.</li>
+          <li>Luvel excludes its local database and preferences from Android Cloud Backup (<code>&lt;cloud-backup&gt;</code>), so your logs are never uploaded to remote cloud storage by the app.</li>
+          <li>Luvel never uses <code>AccessibilityService</code>, never reads screen contents, keystrokes, messages, or notifications from other apps.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>2. Permissions &amp; On-Device Data Processing</h2>
+        <p>Luvel requests only the minimum Android permissions needed to power your virtual garden:</p>
+        <ul>
+          <li>
+            <strong>App Usage Access (<code>android.permission.PACKAGE_USAGE_STATS</code>):</strong>
+            Used strictly on-device via Android's <code>UsageStatsManager</code> to measure foreground duration spent in distracting app categories (Social, Games, Video, Browser) and calculate your daily <em>Clarity</em> score. You can customize or ignore any app at any time in Settings.
+          </li>
+          <li>
+            <strong>Android Health Connect (<code>READ_STEPS</code>, <code>READ_EXERCISE</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code>):</strong>
+            Used strictly on-device to read your daily step count (<code>StepsRecord</code>) and workout session durations (<code>ExerciseSessionRecord</code>) to compute your <em>Vitality</em> score, accelerate plant growth, and progress Energy species. Background read keeps your home-screen widget and 24-hour plant cycles accurate while the app is closed. Health Connect permissions are optional for Balance and Stillness species and required only for Energy species.
+          </li>
+          <li>
+            <strong>Local Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong>
+            Optional and off by default. Requested only if you explicitly enable local plant care alerts or milestone notifications in Settings. All notifications are generated locally on your device.
+          </li>
+        </ul>
+
+        <div class="callout">
+          <strong>Google Health Connect Limited Use Disclosure:</strong>
+          <p style="margin-top:0.4rem;">
+            The use of information received from Health Connect will adhere to the
+            <a href="https://support.google.com/googleplay/android-developer/answer/13823011" target="_blank" rel="noopener noreferrer">Health Connect Permissions Policy</a>,
+            including the <strong>Limited Use requirements</strong>. Health data read by Luvel is processed exclusively on your device to render your plant's growth, mood, challenge journal, and widget. It is never transferred off-device, never sold, never shared with third parties, and never used for advertising, profiling, or credit/insurance decisions.
+          </p>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>3. Storage, Retention &amp; Data Deletion</h2>
+        <p>
+          Plant instances, daily challenge summaries (aggregated minutes, steps, and scores), custom app categories, and user preferences are stored exclusively in Android app-private local storage (Room SQLite and Jetpack DataStore), protected by Android OS storage security.
+        </p>
+        <ul>
+          <li><strong>In-app deletion:</strong> Open <strong>Settings &amp; Apps → General &amp; Data → Delete all local data</strong> to permanently erase all plants, Forest/Graveyard history, Greenhouse passes, and custom app categories immediately.</li>
+          <li><strong>Revoking permissions:</strong> You may revoke Usage Access, Health Connect permissions, or Notification permissions at any time in Android Settings.</li>
+          <li><strong>Full removal:</strong> Uninstalling Luvel immediately deletes all locally stored app data.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>4. Children's Privacy &amp; Contact</h2>
+        <p>
+          Luvel is intended for general audiences aged 13 and older and does not knowingly collect personal information from children.
+        </p>
+        <p>
+          For any privacy question or support request, please contact the developer via the public privacy &amp; support repository:
+          <a href="https://github.com/JooKun/luvel-privacy/issues" target="_blank" rel="noopener noreferrer">github.com/JooKun/luvel-privacy</a>.
+        </p>
+      </section>
+    </div>
+
+    <!-- ========================= ITALIANO ========================= -->
+    <div id="lang-it" class="lang-section" hidden>
+      <section class="hero">
+        <span class="badge">100% Sul Dispositivo · Zero Tracciamento · Nessun Server Esterno</span>
+        <h1>Informativa sulla Privacy — Luvel</h1>
+        <p>
+          <strong>Data di efficacia:</strong> 24 dicembre 2026 ·
+          <strong>Applicazione:</strong> Luvel (<code>io.github.jookun.luvel</code>) ·
+          <strong>Sviluppatore:</strong> JooKun
+        </p>
+        <p>
+          Luvel è un'app Android di benessere digitale che fa crescere piante botaniche virtuali a partire dal tuo equilibrio quotidiano tra tempo sullo schermo e movimento fisico. La privacy è un principio architetturale fondamentale: <strong>tutta l'elaborazione e l'archiviazione avvengono esclusivamente sul tuo dispositivo Android.</strong>
+        </p>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>1. Dati che NON Raccogliamo</h2>
+        <ul>
+          <li>Luvel non prevede <strong>alcun account utente</strong>, nessun login e nessun server cloud.</li>
+          <li>Luvel invia <strong>zero dati personali, di utilizzo o sanitari</strong> a server esterni, servizi di analytics, reti pubblicitarie o terze parti.</li>
+          <li>Luvel esclude il database locale e le preferenze dal Cloud Backup di Android (<code>&lt;cloud-backup&gt;</code>), così i tuoi dati non lasciano mai il telefono.</li>
+          <li>Luvel non utilizza mai <code>AccessibilityService</code> e non legge contenuti dello schermo, testi digitati, messaggi o notifiche di altre app.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>2. Permessi ed Elaborazione Locale</h2>
+        <p>Luvel richiede esclusivamente i permessi Android minimi necessari al funzionamento del giardino:</p>
+        <ul>
+          <li>
+            <strong>Accesso all'utilizzo delle app (<code>android.permission.PACKAGE_USAGE_STATS</code>):</strong>
+            Usato esclusivamente in locale tramite <code>UsageStatsManager</code> per calcolare i minuti di utilizzo delle app per categoria (Social, Giochi, Video, Browser) e determinare il punteggio di <em>Lucidità</em>. Puoi personalizzare o ignorare qualsiasi app nelle Impostazioni.
+          </li>
+          <li>
+            <strong>Android Health Connect (<code>READ_STEPS</code>, <code>READ_EXERCISE</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code>):</strong>
+            Usato esclusivamente in locale per leggere i passi giornalieri (<code>StepsRecord</code>) e le sessioni di allenamento (<code>ExerciseSessionRecord</code>) al fine di calcolare la <em>Vitalità</em>, accelerare la crescita delle piante e coltivare la linea Energia. La lettura in background mantiene aggiornati il widget e i cicli da 24 ore anche ad app chiusa. Health Connect è facoltativo per le linee Equilibrio e Quiete ed è richiesto solo per la linea Energia.
+          </li>
+          <li>
+            <strong>Notifiche locali (<code>android.permission.POST_NOTIFICATIONS</code>):</strong>
+            Facoltativo e disattivato di default. Richiesto solo se attivi esplicitamente gli avvisi locali nelle Impostazioni. Tutte le notifiche sono generate localmente sul dispositivo.
+          </li>
+        </ul>
+
+        <div class="callout">
+          <strong>Dichiarazione Google Health Connect Limited Use:</strong>
+          <p style="margin-top:0.4rem;">
+            L'utilizzo delle informazioni ricevute da Health Connect rispetta integralmente le
+            <a href="https://support.google.com/googleplay/android-developer/answer/13823011" target="_blank" rel="noopener noreferrer">Norme sui permessi di Health Connect</a>,
+            inclusi i <strong>requisiti di Uso Limitato (Limited Use)</strong>. I dati sanitari letti da Luvel vengono elaborati esclusivamente sul dispositivo per mostrare crescita, umore, diario delle sfide e widget della pianta: non vengono mai trasferiti fuori dal dispositivo, né venduti, né condivisi con terze parti, né usati per pubblicità o profilazione.
+          </p>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>3. Conservazione e Cancellazione dei Dati</h2>
+        <p>
+          Le piante, il diario aggregato delle sfide (minuti, passi e punteggi), le categorie app personalizzate e le preferenze sono salvati esclusivamente nello storage privato dell'app (Room SQLite e Jetpack DataStore), protetto dalla sicurezza di archiviazione del sistema operativo Android.
+        </p>
+        <ul>
+          <li><strong>Cancellazione in app:</strong> apri <strong>Impostazioni &amp; App → Generale &amp; Dati → Cancella tutti i dati locali</strong> per rimuovere subito e definitivamente piante, Erbario, Pass Serra e categorie personalizzate.</li>
+          <li><strong>Revoca permessi:</strong> puoi revocare Accesso Utilizzo, Health Connect o Notifiche in qualsiasi momento dalle Impostazioni di Android.</li>
+          <li><strong>Rimozione completa:</strong> la disinstallazione di Luvel elimina immediatamente tutti i dati salvati sul dispositivo.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:1.25rem;">
+        <h2>4. Minori e Contatti</h2>
+        <p>
+          Luvel è destinata a un pubblico generale dai 13 anni in su e non raccoglie consapevolmente dati personali di minori.
+        </p>
+        <p>
+          Per qualsiasi domanda sulla privacy o richiesta di supporto contatta lo sviluppatore tramite il repository pubblico dedicato:
+          <a href="https://github.com/JooKun/luvel-privacy/issues" target="_blank" rel="noopener noreferrer">github.com/JooKun/luvel-privacy</a>.
+        </p>
+      </section>
+    </div>
+
+    <footer>
+      Luvel · <code>io.github.jookun.luvel</code> · 100% On-Device Privacy
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const en = document.getElementById("lang-en");
+      const it = document.getElementById("lang-it");
+      const btnEn = document.getElementById("btnEn");
+      const btnIt = document.getElementById("btnIt");
+      const btnTheme = document.getElementById("btnTheme");
+
+      function setLang(lang) {
+        const isIt = lang === "it";
+        en.hidden = isIt;
+        it.hidden = !isIt;
+        btnEn.classList.toggle("active", !isIt);
+        btnIt.classList.toggle("active", isIt);
+        root.lang = isIt ? "it" : "en";
+        syncThemeLabel();
+      }
+
+      function syncThemeLabel() {
+        const isDark = root.getAttribute("data-theme") !== "light";
+        const isIt = root.lang === "it";
+        btnTheme.textContent = isIt
+          ? (isDark ? "Tema: Scuro" : "Tema: Chiaro")
+          : (isDark ? "Theme: Dark" : "Theme: Light");
+      }
+
+      if ((navigator.language || "").toLowerCase().startsWith("it")) {
+        setLang("it");
+      } else {
+        setLang("en");
+      }
+
+      btnEn.addEventListener("click", () => setLang("en"));
+      btnIt.addEventListener("click", () => setLang("it"));
+      btnTheme.addEventListener("click", () => {
+        const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+        root.setAttribute("data-theme", next);
+        syncThemeLabel();
+      });
+    })();
+  </script>
+</body>
+</html>
