@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Luvel — Privacy Policy / Informativa sulla Privacy</title>
   <meta name="description" content="Official Privacy Policy for the Luvel Android application (io.github.jookun.luvel), including Android Usage Access and Google Health Connect Limited Use disclosures." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='26' fill='%230F1412'/%3E%3Cpath fill='%235B856E' d='M52.3,49.0 L55.7,49.0 L55.7,77.2 Q55.7,79.0 54.0,79.0 Q52.3,79.0 52.3,77.2 Z'/%3E%3Cpath fill='%232E6B4A' d='M54.6,67.5 C55.6,55.2 63.8,47.4 77.6,47.0 C75.6,59.4 66.8,67.2 54.6,67.5 Z'/%3E%3Cpath fill='%238FC7A2' d='M53.4,64.2 C40.4,63.4 31.8,54.8 30.4,41.0 C44.2,41.8 52.4,50.4 53.4,64.2 Z'/%3E%3Cpath fill='%23B2DFC1' d='M54.0,53.4 C47.6,47.2 47.6,37.8 54.0,29.6 C60.4,37.8 60.4,47.2 54.0,53.4 Z'/%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #0f1412;
@@ -69,11 +70,12 @@
       font-weight: 700;
       font-size: 1.15rem;
     }
-    .brand img {
+    .brand svg {
       width: 32px;
       height: 32px;
       border-radius: 9px;
       border: 1px solid var(--outline-variant);
+      flex-shrink: 0;
     }
     .controls {
       display: flex;
@@ -131,7 +133,7 @@
     p { margin: 0 0 0.85rem; color: var(--on-surface-variant); }
     p:last-child, ul:last-child { margin-bottom: 0; }
     ul { margin: 0 0 0.85rem; padding-left: 1.3rem; color: var(--on-surface-variant); }
-    li { margin-bottom: 0.35rem; }
+    li { margin-bottom: 0.45rem; }
     strong { color: var(--on-surface); }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -147,7 +149,7 @@
       background: var(--surface);
       padding: 0.95rem 1.15rem;
       border-radius: 14px;
-      margin-top: 0.65rem;
+      margin-top: 0.75rem;
     }
     a { color: var(--primary); }
     .lang-section[hidden] { display: none; }
@@ -163,7 +165,16 @@
   <header>
     <div class="header-inner">
       <div class="brand">
-        <img src="luvel-icon.svg" alt="Luvel icon" />
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="32" height="32" aria-hidden="true">
+          <rect width="108" height="108" rx="26" fill="#0F1412" />
+          <path fill="#5B856E" d="M52.3,49.0 L55.7,49.0 L55.7,77.2 Q55.7,79.0 54.0,79.0 Q52.3,79.0 52.3,77.2 Z" />
+          <path fill="#2E6B4A" d="M54.6,67.5 C55.6,55.2 63.8,47.4 77.6,47.0 C75.6,59.4 66.8,67.2 54.6,67.5 Z" />
+          <path fill="none" stroke="#4D946E" stroke-width="1.5" stroke-linecap="round" d="M56.2,65.6 Q64.2,57.4 73.2,50.8" />
+          <path fill="#8FC7A2" d="M53.4,64.2 C40.4,63.4 31.8,54.8 30.4,41.0 C44.2,41.8 52.4,50.4 53.4,64.2 Z" />
+          <path fill="none" stroke="#BFEAD0" stroke-width="1.5" stroke-linecap="round" d="M51.4,61.8 Q43.6,53.2 35.0,45.2" />
+          <path fill="#B2DFC1" d="M54.0,53.4 C47.6,47.2 47.6,37.8 54.0,29.6 C60.4,37.8 60.4,47.2 54.0,53.4 Z" />
+          <path fill="none" stroke="#D9F5E3" stroke-width="1.3" stroke-linecap="round" d="M54.0,50.4 L54.0,34.8" />
+        </svg>
         <span>Luvel · Privacy Policy</span>
       </div>
       <div class="controls">
@@ -178,43 +189,49 @@
     <!-- ========================= ENGLISH ========================= -->
     <div id="lang-en" class="lang-section">
       <section class="hero">
-        <span class="badge">100% On-Device · Zero Tracking · No External Servers</span>
+        <span class="badge">100% On-Device · Zero Tracking · No Internet Permission</span>
         <h1>Privacy Policy — Luvel</h1>
         <p>
-          <strong>Effective Date:</strong> December 24, 2026 ·
+          <strong>Last updated:</strong> December 26, 2026 ·
           <strong>Application:</strong> Luvel (<code>io.github.jookun.luvel</code>) ·
           <strong>Developer:</strong> JooKun
         </p>
         <p>
-          Luvel is a digital wellbeing and mindful habit-building Android app that grows virtual botanical plants based on your daily balance of screen time and physical activity. Your privacy is a core architectural principle: <strong>all processing and storage happen exclusively on your Android device.</strong>
+          Luvel is a digital wellbeing and mindful habit-building Android app that grows virtual botanical plants across rolling 24-hour cycles based on your balance of screen time and physical activity. Your privacy is a core architectural guarantee: <strong>all data processing and storage happen exclusively on your Android device.</strong>
         </p>
       </section>
 
       <section class="card" style="margin-top:1.25rem;">
-        <h2>1. Data We Do NOT Collect</h2>
+        <h2>1. Data We Do NOT Collect &amp; Permissions We Never Request</h2>
         <ul>
-          <li>Luvel has <strong>no user accounts</strong>, no login, and no cloud backend.</li>
-          <li>Luvel sends <strong>zero personal, usage, or health data</strong> to any external server, analytics service, advertising network, or third party.</li>
-          <li>Luvel excludes its local database and preferences from Android Cloud Backup (<code>&lt;cloud-backup&gt;</code>), so your logs are never uploaded to remote cloud storage by the app.</li>
-          <li>Luvel never uses <code>AccessibilityService</code>, never reads screen contents, keystrokes, messages, or notifications from other apps.</li>
+          <li>Luvel has <strong>no user accounts</strong>, no login, no cloud backend, and zero analytics, crash-reporting, or advertising SDKs.</li>
+          <li>Luvel transmits <strong>zero personal, app-usage, or health data</strong> to any external server or third party.</li>
+          <li><strong>No <code>INTERNET</code> permission:</strong> Luvel does not declare <code>android.permission.INTERNET</code> in its manifest, so the app cannot transmit data over the network. Opening this Privacy Policy simply hands the URL to your device's browser via Android <code>Intent.ACTION_VIEW</code>.</li>
+          <li><strong>No <code>AD_ID</code> permission:</strong> Luvel never accesses the Google Advertising ID and displays no ads.</li>
+          <li><strong>No <code>QUERY_ALL_PACKAGES</code> permission:</strong> Package visibility (<code>&lt;queries&gt;</code>) is strictly limited to the Health Connect provider, launcher app labels for your categorizer, and Home launchers (so they are excluded from usage totals).</li>
+          <li><strong>No <code>AccessibilityService</code>:</strong> Luvel never uses Android Accessibility APIs and never reads screen contents, keystrokes, messages, or notifications from other apps.</li>
         </ul>
       </section>
 
       <section class="card" style="margin-top:1.25rem;">
         <h2>2. Permissions &amp; On-Device Data Processing</h2>
-        <p>Luvel requests only the minimum Android permissions needed to power your virtual garden:</p>
+        <p>Luvel requests only the minimum Android permissions needed for the botanical line you choose to grow:</p>
         <ul>
           <li>
             <strong>App Usage Access (<code>android.permission.PACKAGE_USAGE_STATS</code>):</strong>
-            Used strictly on-device via Android's <code>UsageStatsManager</code> to measure foreground duration spent in distracting app categories (Social, Games, Video, Browser) and calculate your daily <em>Clarity</em> score. You can customize or ignore any app at any time in Settings.
+            Used strictly on-device via Android's <code>UsageStatsManager</code> to measure foreground time spent in distracting app categories (Social, Games, Video, Browser) and compute your <em>Clarity</em> score for the <strong>Stillness</strong> (<code>DIGITAL_DETOX</code>) and <strong>Balance</strong> (<code>BALANCED</code>) species lines. You can recategorize or ignore any app at any time in Settings.
           </li>
           <li>
-            <strong>Android Health Connect (<code>READ_STEPS</code>, <code>READ_EXERCISE</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code>):</strong>
-            Used strictly on-device to read your daily step count (<code>StepsRecord</code>) and workout session durations (<code>ExerciseSessionRecord</code>) to compute your <em>Vitality</em> score, accelerate plant growth, and progress Energy species. Background read keeps your home-screen widget and 24-hour plant cycles accurate while the app is closed. Health Connect permissions are optional for Balance and Stillness species and required only for Energy species.
+            <strong>Android Health Connect — Base Read (<code>READ_STEPS</code>, <code>READ_EXERCISE</code>):</strong>
+            Requested <strong>on-demand and required only</strong> for the <strong>Energy</strong> (<code>ACTIVE_HEALTH</code>) and <strong>Balance</strong> (<code>BALANCED</code>) species lines. Used strictly on-device to read daily step counts (<code>StepsRecord</code>) and workout sessions (<code>ExerciseSessionRecord</code>) to compute your <em>Vitality</em> score, applying local time-interval deduplication so steps overlapping logged workouts are never counted twice. The <strong>Stillness</strong> (<code>DIGITAL_DETOX</code>) line works <strong>completely without Health Connect</strong>.
+          </li>
+          <li>
+            <strong>Android Health Connect — Background Read (<code>READ_HEALTH_DATA_IN_BACKGROUND</code>):</strong>
+            Requested <strong>separately after the base Health Connect permissions</strong>, preceded by a dedicated in-app disclosure explaining its purpose. Used strictly on-device and exclusively to keep your home-screen widgets up to date and close rolling 24-hour plant cycles accurately while the app is closed. This permission is optional: if declined, Health Connect still syncs in the foreground whenever you open Luvel.
           </li>
           <li>
             <strong>Local Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong>
-            Optional and off by default. Requested only if you explicitly enable local plant care alerts or milestone notifications in Settings. All notifications are generated locally on your device.
+            Optional and off by default. Requested only if you explicitly enable local plant care alerts or milestone notifications during onboarding or in Settings. All notifications are generated locally on your device.
           </li>
         </ul>
 
@@ -223,20 +240,22 @@
           <p style="margin-top:0.4rem;">
             The use of information received from Health Connect will adhere to the
             <a href="https://support.google.com/googleplay/android-developer/answer/13823011" target="_blank" rel="noopener noreferrer">Health Connect Permissions Policy</a>,
-            including the <strong>Limited Use requirements</strong>. Health data read by Luvel is processed exclusively on your device to render your plant's growth, mood, challenge journal, and widget. It is never transferred off-device, never sold, never shared with third parties, and never used for advertising, profiling, or credit/insurance decisions.
+            including the <strong>Limited Use requirements</strong>. Health data read by Luvel is processed exclusively on your device to compute your Vitality score and render your plant's growth, mood, challenge journal, and widgets. It is never transferred off-device, never sold, never shared with third parties, and never used for advertising, profiling, or credit/insurance decisions.
           </p>
         </div>
       </section>
 
       <section class="card" style="margin-top:1.25rem;">
-        <h2>3. Storage, Retention &amp; Data Deletion</h2>
+        <h2>3. Local Storage, Backup, Device Transfer &amp; Data Deletion</h2>
         <p>
-          Plant instances, daily challenge summaries (aggregated minutes, steps, and scores), custom app categories, and user preferences are stored exclusively in Android app-private local storage (Room SQLite and Jetpack DataStore), protected by Android OS storage security.
+          Active plants, Herbarium/Diorama placements, daily challenge summaries (aggregated minutes, steps, and scores), custom app categories, widget snapshots, and preferences are stored exclusively in Android app-private local storage (Room SQLite and Jetpack DataStore), protected by Android OS storage security.
         </p>
         <ul>
-          <li><strong>In-app deletion:</strong> Open <strong>Settings &amp; Apps → General &amp; Data → Delete all local data</strong> to permanently erase all plants, Forest/Graveyard history, Greenhouse passes, and custom app categories immediately.</li>
-          <li><strong>Revoking permissions:</strong> You may revoke Usage Access, Health Connect permissions, or Notification permissions at any time in Android Settings.</li>
-          <li><strong>Full removal:</strong> Uninstalling Luvel immediately deletes all locally stored app data.</li>
+          <li><strong>Cloud Backup disabled:</strong> Luvel explicitly excludes all databases, files, and shared preferences from Android Cloud Backup (<code>&lt;cloud-backup&gt;</code> in <code>data_extraction_rules.xml</code> and <code>backup_rules.xml</code>), so your usage and health logs are never uploaded to cloud backup services.</li>
+          <li><strong>Local Device-to-Device (D2D) Transfer only:</strong> Direct local device-to-device migration (<code>&lt;device-transfer&gt;</code>) is enabled solely for your local Room database (<code>luvel.db*</code>) and preference files (<code>luvel_user_prefs.preferences_pb</code>, <code>onboarding_prefs.preferences_pb</code>), allowing you to preserve your garden when transferring directly between physical devices without cloud upload.</li>
+          <li><strong>In-app deletion:</strong> Open <strong>Settings &amp; Apps → General &amp; Data → Delete all local data</strong> to permanently erase all active plants, Herbarium / Digital Garden Diorama &amp; Journal history (Forest, Graveyard, and daily snapshots), custom app categories, local garden progress preferences, and reset home-screen widget snapshots immediately.</li>
+          <li><strong>Revoking permissions:</strong> You may revoke Usage Access, Health Connect (including background read), or Notification permissions at any time in Android Settings.</li>
+          <li><strong>Full removal:</strong> Uninstalling Luvel (or clearing app storage in Android Settings) immediately deletes all locally stored app data and preferences.</li>
         </ul>
       </section>
 
@@ -255,43 +274,49 @@
     <!-- ========================= ITALIANO ========================= -->
     <div id="lang-it" class="lang-section" hidden>
       <section class="hero">
-        <span class="badge">100% Sul Dispositivo · Zero Tracciamento · Nessun Server Esterno</span>
+        <span class="badge">100% Sul Dispositivo · Zero Tracciamento · Nessun Permesso Internet</span>
         <h1>Informativa sulla Privacy — Luvel</h1>
         <p>
-          <strong>Data di efficacia:</strong> 24 dicembre 2026 ·
+          <strong>Ultimo aggiornamento:</strong> 26 dicembre 2026 ·
           <strong>Applicazione:</strong> Luvel (<code>io.github.jookun.luvel</code>) ·
           <strong>Sviluppatore:</strong> JooKun
         </p>
         <p>
-          Luvel è un'app Android di benessere digitale che fa crescere piante botaniche virtuali a partire dal tuo equilibrio quotidiano tra tempo sullo schermo e movimento fisico. La privacy è un principio architetturale fondamentale: <strong>tutta l'elaborazione e l'archiviazione avvengono esclusivamente sul tuo dispositivo Android.</strong>
+          Luvel è un'app Android di benessere digitale che fa crescere piante botaniche virtuali su cicli rolling di 24 ore a partire dal tuo equilibrio tra tempo sullo schermo e movimento fisico. La privacy è una garanzia architetturale fondamentale: <strong>tutta l'elaborazione e l'archiviazione avvengono esclusivamente sul tuo dispositivo Android.</strong>
         </p>
       </section>
 
       <section class="card" style="margin-top:1.25rem;">
-        <h2>1. Dati che NON Raccogliamo</h2>
+        <h2>1. Dati che NON Raccogliamo e Permessi Mai Richiesti</h2>
         <ul>
-          <li>Luvel non prevede <strong>alcun account utente</strong>, nessun login e nessun server cloud.</li>
-          <li>Luvel invia <strong>zero dati personali, di utilizzo o sanitari</strong> a server esterni, servizi di analytics, reti pubblicitarie o terze parti.</li>
-          <li>Luvel esclude il database locale e le preferenze dal Cloud Backup di Android (<code>&lt;cloud-backup&gt;</code>), così i tuoi dati non lasciano mai il telefono.</li>
-          <li>Luvel non utilizza mai <code>AccessibilityService</code> e non legge contenuti dello schermo, testi digitati, messaggi o notifiche di altre app.</li>
+          <li>Luvel non prevede <strong>alcun account utente</strong>, nessun login, nessun server cloud e zero SDK di analytics, crash reporting o pubblicità.</li>
+          <li>Luvel invia <strong>zero dati personali, di utilizzo delle app o sanitari</strong> a server esterni o terze parti.</li>
+          <li><strong>Nessun permesso <code>INTERNET</code>:</strong> Luvel non dichiara <code>android.permission.INTERNET</code> nel proprio manifest, rendendo tecnicamente impossibile qualsiasi invio di dati in rete. L'apertura di questa informativa apre semplicemente il browser di sistema tramite <code>Intent.ACTION_VIEW</code>.</li>
+          <li><strong>Nessun permesso <code>AD_ID</code>:</strong> Luvel non accede mai all'ID pubblicitario di Google e non mostra annunci.</li>
+          <li><strong>Nessun permesso <code>QUERY_ALL_PACKAGES</code>:</strong> la visibilità dei pacchetti (<code>&lt;queries&gt;</code>) è strettamente limitata al provider Health Connect, ai nomi leggibili delle app nel categorizzatore e ai launcher Home (per escluderli dal conteggio).</li>
+          <li><strong>Nessun <code>AccessibilityService</code>:</strong> Luvel non usa mai le API di accessibilità di Android e non legge contenuti dello schermo, testi digitati, messaggi o notifiche di altre app.</li>
         </ul>
       </section>
 
       <section class="card" style="margin-top:1.25rem;">
         <h2>2. Permessi ed Elaborazione Locale</h2>
-        <p>Luvel richiede esclusivamente i permessi Android minimi necessari al funzionamento del giardino:</p>
+        <p>Luvel richiede esclusivamente i permessi Android minimi necessari alla linea botanica che scegli di coltivare:</p>
         <ul>
           <li>
             <strong>Accesso all'utilizzo delle app (<code>android.permission.PACKAGE_USAGE_STATS</code>):</strong>
-            Usato esclusivamente in locale tramite <code>UsageStatsManager</code> per calcolare i minuti di utilizzo delle app per categoria (Social, Giochi, Video, Browser) e determinare il punteggio di <em>Lucidità</em>. Puoi personalizzare o ignorare qualsiasi app nelle Impostazioni.
+            Usato esclusivamente in locale tramite <code>UsageStatsManager</code> per misurare i minuti di utilizzo in primo piano nelle categorie di app distraenti (Social, Giochi, Video, Browser) e calcolare il punteggio di <em>Lucidità</em> per le linee <strong>Quiete</strong> (<code>DIGITAL_DETOX</code>) ed <strong>Equilibrio</strong> (<code>BALANCED</code>). Puoi ricategorizzare o ignorare qualsiasi app in ogni momento nelle Impostazioni.
           </li>
           <li>
-            <strong>Android Health Connect (<code>READ_STEPS</code>, <code>READ_EXERCISE</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code>):</strong>
-            Usato esclusivamente in locale per leggere i passi giornalieri (<code>StepsRecord</code>) e le sessioni di allenamento (<code>ExerciseSessionRecord</code>) al fine di calcolare la <em>Vitalità</em>, accelerare la crescita delle piante e coltivare la linea Energia. La lettura in background mantiene aggiornati il widget e i cicli da 24 ore anche ad app chiusa. Health Connect è facoltativo per le linee Equilibrio e Quiete ed è richiesto solo per la linea Energia.
+            <strong>Android Health Connect — Lettura base (<code>READ_STEPS</code>, <code>READ_EXERCISE</code>):</strong>
+            Richiesto <strong>on-demand e necessario solo</strong> per le linee <strong>Energia</strong> (<code>ACTIVE_HEALTH</code>) ed <strong>Equilibrio</strong> (<code>BALANCED</code>). Usato esclusivamente in locale per leggere i passi giornalieri (<code>StepsRecord</code>) e le sessioni di allenamento (<code>ExerciseSessionRecord</code>) al fine di calcolare il punteggio di <em>Vitalità</em>, applicando una deduplica locale per intervalli temporali così che i passi sovrapposti agli allenamenti non vengano mai contati due volte. La linea <strong>Quiete</strong> (<code>DIGITAL_DETOX</code>) funziona <strong>completamente senza Health Connect</strong>.
+          </li>
+          <li>
+            <strong>Android Health Connect — Lettura in background (<code>READ_HEALTH_DATA_IN_BACKGROUND</code>):</strong>
+            Richiesto <strong>in modo separato dopo i permessi base di Health Connect</strong>, preceduto da un'informativa dedicata in app che ne spiega la finalità. Usato esclusivamente in locale sul dispositivo per mantenere aggiornati i widget nella schermata Home e chiudere correttamente i cicli di 24 ore in background ad app chiusa. È facoltativo: se rifiutato, la sincronizzazione continua a funzionare in primo piano ogni volta che apri Luvel.
           </li>
           <li>
             <strong>Notifiche locali (<code>android.permission.POST_NOTIFICATIONS</code>):</strong>
-            Facoltativo e disattivato di default. Richiesto solo se attivi esplicitamente gli avvisi locali nelle Impostazioni. Tutte le notifiche sono generate localmente sul dispositivo.
+            Facoltativo e disattivato di default. Richiesto solo se attivi esplicitamente gli avvisi locali di cura o i traguardi durante l'onboarding o nelle Impostazioni. Tutte le notifiche sono generate localmente sul dispositivo.
           </li>
         </ul>
 
@@ -300,20 +325,22 @@
           <p style="margin-top:0.4rem;">
             L'utilizzo delle informazioni ricevute da Health Connect rispetta integralmente le
             <a href="https://support.google.com/googleplay/android-developer/answer/13823011" target="_blank" rel="noopener noreferrer">Norme sui permessi di Health Connect</a>,
-            inclusi i <strong>requisiti di Uso Limitato (Limited Use)</strong>. I dati sanitari letti da Luvel vengono elaborati esclusivamente sul dispositivo per mostrare crescita, umore, diario delle sfide e widget della pianta: non vengono mai trasferiti fuori dal dispositivo, né venduti, né condivisi con terze parti, né usati per pubblicità o profilazione.
+            inclusi i <strong>requisiti di Uso Limitato (Limited Use)</strong>. I dati sanitari letti da Luvel vengono elaborati esclusivamente sul dispositivo per calcolare la Vitalità e mostrare crescita, umore, diario delle sfide e widget della pianta: non vengono mai trasferiti fuori dal dispositivo, né venduti, né condivisi con terze parti, né usati per pubblicità, profilazione o valutazioni creditizie/assicurative.
           </p>
         </div>
       </section>
 
       <section class="card" style="margin-top:1.25rem;">
-        <h2>3. Conservazione e Cancellazione dei Dati</h2>
+        <h2>3. Archiviazione Locale, Backup, Trasferimento e Cancellazione dei Dati</h2>
         <p>
-          Le piante, il diario aggregato delle sfide (minuti, passi e punteggi), le categorie app personalizzate e le preferenze sono salvati esclusivamente nello storage privato dell'app (Room SQLite e Jetpack DataStore), protetto dalla sicurezza di archiviazione del sistema operativo Android.
+          Le piante attive, le posizioni nel Diorama dell'Erbario, il diario aggregato delle sfide (minuti, passi e punteggi), le categorie app personalizzate, gli snapshot dei widget e le preferenze sono salvati esclusivamente nello storage privato dell'app (Room SQLite e Jetpack DataStore), protetto dalla sicurezza di archiviazione del sistema operativo Android.
         </p>
         <ul>
-          <li><strong>Cancellazione in app:</strong> apri <strong>Impostazioni &amp; App → Generale &amp; Dati → Cancella tutti i dati locali</strong> per rimuovere subito e definitivamente piante, Erbario, Pass Serra e categorie personalizzate.</li>
-          <li><strong>Revoca permessi:</strong> puoi revocare Accesso Utilizzo, Health Connect o Notifiche in qualsiasi momento dalle Impostazioni di Android.</li>
-          <li><strong>Rimozione completa:</strong> la disinstallazione di Luvel elimina immediatamente tutti i dati salvati sul dispositivo.</li>
+          <li><strong>Cloud Backup disabilitato:</strong> Luvel esclude esplicitamente database, file e preferenze dal Cloud Backup di Android (<code>&lt;cloud-backup&gt;</code> in <code>data_extraction_rules.xml</code> e <code>backup_rules.xml</code>), così i tuoi dati di utilizzo e salute non vengono mai caricati su backup cloud remoti.</li>
+          <li><strong>Solo trasferimento locale Dispositivo-a-Dispositivo (D2D):</strong> è consentita esclusivamente la migrazione locale diretta tra dispositivi (<code>&lt;device-transfer&gt;</code>) per il database Room locale (<code>luvel.db*</code>) e i file preferenze (<code>luvel_user_prefs.preferences_pb</code>, <code>onboarding_prefs.preferences_pb</code>), così da poter conservare il giardino nel passaggio diretto a un nuovo telefono senza passare dal cloud.</li>
+          <li><strong>Cancellazione in app:</strong> apri <strong>Impostazioni &amp; App → Generale &amp; Dati → Cancella tutti i dati locali</strong> per eliminare subito e definitivamente le piante attive, l'Erbario / Diorama e Diario (Foresta, Cimitero e snapshot giornalieri), le categorie app personalizzate, le preferenze di progresso del giardino e azzerare gli snapshot dei widget.</li>
+          <li><strong>Revoca permessi:</strong> puoi revocare Accesso Utilizzo, Health Connect (inclusa la lettura in background) o Notifiche in qualsiasi momento dalle Impostazioni di Android.</li>
+          <li><strong>Rimozione completa:</strong> la disinstallazione di Luvel (o la cancellazione dei dati app dalle Impostazioni Android) elimina immediatamente tutti i dati e le preferenze salvate sul dispositivo.</li>
         </ul>
       </section>
 
